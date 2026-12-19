@@ -1,5 +1,4 @@
 name: Build KYVO Tweaks
-name: Build KYVO Tweaks
 on:
   push:
     branches: [main]
